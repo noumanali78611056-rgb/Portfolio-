@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jane Doe - Graphic Designer &amp; Art Director Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        scroll-behavior: smooth;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-5xl flex-1">
+<!-- TopNavBar -->
+<header class="sticky top-5 z-50 flex items-center justify-between whitespace-nowrap border border-solid border-slate-200/80 dark:border-slate-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm rounded-xl px-10 py-3 mx-4 md:mx-0">
+<a class="flex items-center gap-4 text-slate-900 dark:text-white" href="#">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"></path>
+</g>
+<defs><clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath></defs>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Jane Doe</h2>
+</a>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#work">Work</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#about">About</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#contact">Contact</a>
+</div>
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity" href="#contact">
+<span class="truncate">Get In Touch</span>
+</a>
+</div>
+</header>
+<main class="flex flex-col gap-16 md:gap-24 mt-16">
+<!-- HeroSection -->
+<section class="@container px-4" id="hero">
+<div class="flex flex-col-reverse gap-8 @[864px]:flex-row @[864px]:items-center">
+<div class="flex flex-col gap-6 text-center @[864px]:text-left @[864px]:justify-center">
+<div class="flex flex-col gap-2">
+<h1 class="graphic_designer_portfolio/dp.jpeg">
+                                            Jane Doe - Graphic Designer &amp; Art Director
+                                        </h1>
+<h2 class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal @[480px]:text-lg">
+                                            Creating visually stunning and effective design solutions that bring brands to life. Specializing in branding, UI/UX, and illustration.
+                                        </h2>
+</div>
+<a class="flex self-center @[864px]:self-start min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base hover:opacity-90 transition-opacity" href="#work">
+<span class="truncate">View My Work</span>
+</a>
+</div>
+<div class="w-full shrink-0 bg-center bg-no-repeat aspect-square bg-cover rounded-xl @[864px]:w-1/2" data-alt="Abstract portrait of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPp8lQgfddkm0QNsmQueDjZcpGSgm2hlluSsjqEyTu9RbtR1123Jkzun0piYqa3pHdJPQ-3qeNMcmW_FNXRH-5WtdzVKXjCYvnMrDBikGrzIqYs0l84dK14pIunwYB3UC_HwsrihcIn2agl6UUi8HfrWoQ9G8dO-fzkE829pfowMuS_UmFS37rjbJY-7wZknWXaMCSzqD6jLh05GPcHT1nGf3_nqCavLNCRyNKMjUjtZTtSOo5CB54vxrJ9_VB4ByMMzgu4KOHZliF");'></div>
+</div>
+</section>
+<!-- My Work Section -->
+<section class="flex flex-col" id="work">
+<div class="px-4 pb-3 pt-5">
+<h2 class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">My Work</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-4">
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end aspect-[3/4] overflow-hidden" data-alt="Abstract branding for Project Alpha">
+<img alt="Project Alpha - Branding" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAim0P6Ac-8Ls6BFDODFiWMG0k9gbLXcGZ57Rr8r31IgjKcf4UgNl58lKU5CBjp4ZkiIdxVZ3ahS0_Vxmc3Ro0eOX65Juloh9n2jnb8vgJefTq-Pm1Rj2_FsubHV8X7ZGf65-ZpwlBEYlWymjGZ1KRJQ019wwzARiFmZ6uhSNQazcGLeh8vYpU0DdiS2gS1sEV6QD5UCOv0cISYR5gWVsZA7-LuQtmDsPmC1mY-K8p1tlA_N_coZtnJCOxK_mC2g_cf2xp46nnSR3xl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative p-4">
+<p class="text-white text-base font-bold leading-tight w-4/5 line-clamp-3">Project Alpha - Branding</p>
+</div>
+</div>
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end aspect-[3/4] overflow-hidden" data-alt="Mobile app UI for Project Beta">
+<img alt="Project Beta - UI/UX" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiAlRe2lm8jBj32KM2UyTQyhaljqIl7Q2ZMkjdyydNGXTQ9eRgs2u5bA38R8-_5u_9-FpCpJJvkLs9_zgo9Nm-lmTm822NfwMMAv0M1P1LQPw8na0UgsReDxQeqxbj55B_yfrpIc_-sECl5LJ6TbYDdt6oMTYyHEeqI7LRNVDiTCrT9zoslQhGOioJtFoaWs8CKfvckOvFvPQqfyjW3EB1nz1fAsmIsyyx46MtYHm3je_DhQeEMZAeLj7JRAHX8bEtW5MWi_PKX_t-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative p-4">
+<p class="text-white text-base font-bold leading-tight w-4/5 line-clamp-3">Project Beta - UI/UX</p>
+</div>
+</div>
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end aspect-[3/4] overflow-hidden" data-alt="Colorful illustration for Project Gamma">
+<img alt="Project Gamma - Illustration" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSo0-vsp6agWdkbjA1M31RprhQLZ29bQBURguyiIXFDWonwgNNlbOsbv4d662zghYDEMRrlT-vx6Po11QZ7tPBgTFT4_xA2YOpIa3XztNDOWZz9Qe5lLA8GGocETGHhOkXfdbelLXkKhySmjTMcABxZV-TQpDXkpw4qUCx_Mv94QJPZouGYt23Yy5pwo1Y7-gIeir2AfwkrNuIO93GkCNenUrcTJH_RGAOqYnHG-73KHkG2XS5bWHBIa7sshlJ1vLWK5sBQbZKLiAD"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative p-4">
+<p class="text-white text-base font-bold leading-tight w-4/5 line-clamp-3">Project Gamma - Illustration</p>
+</div>
+</div>
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end aspect-[3/4] overflow-hidden" data-alt="Branding materials for Project Delta">
+<img alt="Project Delta - Branding" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt9H8FY3sMHGV6Eg8B2NRXHe-iIidjdQ6XpfO1xtgBy3Cg1dkKj6NjEq7ywEZd3R7SPn6KjmmoczJZgXVSlsln6B6GoH0OT3uCUJDEriVhxIu0iDowGmc2o-Y3W3PCEi0wumt-W28xq5lRDMMeJ2NcmkuNvET88G5CPEnR_AQS4YWSn9HLHV_eFDPXlkX4_crMEdja6OUaF_WIo4s7XpS1kBhG05sVE6PU6DOfjcz6xfY_wHNhoPPFF6u_qsS5VFoI62k7NkhOCDRL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative p-4">
+<p class="text-white text-base font-bold leading-tight w-4/5 line-clamp-3">Project Delta - Branding</p>
+</div>
+</div>
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end aspect-[3/4] overflow-hidden" data-alt="Web design for Project Epsilon">
+<img alt="Project Epsilon - UI/UX" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfMVPyw2yezQ9pMUETDWE9MkbEQ_1o1wgGIKPpPkfJPYwZ7vIv7Qva0Ol4KnshsJez-Uf3Q11CU_GvvEz278u0FnolbBVHCuiUa5sAMNydE1tU_zdRM2yacl-5cZCKpfgOZ7dq1r2b9I6X3I9IBan5SnfDxWwHxDMziuw1x9pIXsncMrH1BgEPctMbpy8j5hhnxX6ct9H62cAT5K_urTJEXi19s0MkDZTCgB4Wg6r2574MuN4PNll5o4YOJWBlFf1wmDoV2DlXUE51"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative p-4">
+<p class="text-white text-base font-bold leading-tight w-4/5 line-clamp-3">Project Epsilon - UI/UX</p>
+</div>
+</div>
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end aspect-[3/4] overflow-hidden" data-alt="Character illustration for Project Zeta">
+<img alt="Project Zeta - Illustration" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXrwDDJDegb9mWVH1O8Kj8MrHQV3ccRyGJdPi7yBOiJvItMol9DKoV8jl_yZQmcPBFPfV9_fIvjLr389PitrU56qfEMMHHAFJcYMRhIRit7d0UM9485CcR2sa99IDS8wrWveGqrRdgB_3d7AEiGNamyz5RBPfnfCez3pO1hyg1AW_mOzSmbjMNPbXN7sNY90X9PsErsza-u6Jci4MSucsYZHj0tMvwlxdcL_oXdmuzOYAISkNjGQonj6nr24zdg6FVIEsVp9yJd6rq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative p-4">
+<p class="text-white text-base font-bold leading-tight w-4/5 line-clamp-3">Project Zeta - Illustration</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="flex flex-col" id="about">
+<div class="px-4 pb-3 pt-5">
+<h2 class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">About Me</h2>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 p-4">
+<img class="w-full md:w-1/3 h-auto object-cover rounded-xl aspect-square md:aspect-auto" data-alt="Professional headshot of Jane Doe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUo4Xk_mtOc4RGxwsHVIEN-YeKCEZTkZ56nQSEtp_jdtO60-uhg3O9j-GVbZFp8wWkaw7uDCbDG6GZV4JBm-VFmXtMcyJoLXv7lHeQb4fnuUZ3UczLUfp-wc5UFAtRP_f_RscACCwTZtQPuGEkpRPabncg_PoF2eQ3D6InL-Njg-DGSoT3M64f3IjnvCPh9L_9AD0wiqPvGCPQvnzGGQY7HDleoHT2XzBBiIht6MlNjPUbfsKuB1djXqqIwoLCDQ5KAjorqUTsEoK0"/>
+<div class="flex flex-col gap-4 text-center md:text-left">
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
+                                        Hi, I'm Jane Doe, a passionate graphic designer and art director with over 8 years of experience in the creative industry. My expertise lies in creating memorable brand identities, intuitive user interfaces, and captivating illustrations. I thrive on turning complex problems into beautiful, functional design solutions. I believe in a collaborative approach, working closely with clients to understand their vision and bring it to life.
+                                    </p>
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
+                                        When I'm not designing, you can find me exploring art museums, sketching in a local coffee shop, or hiking in the great outdoors to find new inspiration.
+                                    </p>
+<a class="flex self-center md:self-start min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 mt-2 border border-primary text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/10 transition-colors" href="#">
+<span class="truncate">Download Resume</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="flex flex-col" id="contact">
+<div class="px-4 pb-3 pt-5 text-center">
+<h2 class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Let's work together</h2>
+<p class="text-slate-600 dark:text-slate-400 mt-1">Have a project in mind? Let's talk.</p>
+</div>
+<div class="p-4 w-full max-w-lg mx-auto">
+<form action="#" class="flex flex-col gap-4">
+<div>
+<label class="sr-only" for="name">Name</label>
+<input class="w-full h-12 px-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 border-slate-300 dark:border-slate-700 focus:ring-primary focus:border-primary" id="name" placeholder="Name" type="text"/>
+</div>
+<div>
+<label class="sr-only" for="email">Email</label>
+<input class="w-full h-12 px-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 border-slate-300 dark:border-slate-700 focus:ring-primary focus:border-primary" id="email" placeholder="Email" type="email"/>
+</div>
+<div>
+<label class="sr-only" for="message">Message</label>
+<textarea class="w-full p-4 rounded-lg bg-slate-100 dark:bg-slate-800/50 border-slate-300 dark:border-slate-700 focus:ring-primary focus:border-primary" id="message" placeholder="Message" rows="5"></textarea>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity" type="submit">
+<span class="truncate">Send Message</span>
+</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="mt-16 md:mt-24 border-t border-solid border-slate-200 dark:border-slate-800 px-4 py-8">
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="text-sm text-slate-500 dark:text-slate-400">© 2024 Jane Doe. All rights reserved.</p>
+<div class="flex items-center gap-4">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" data-alt="Behance Profile" href="#">
+<svg class="size-6" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.75 10.5H4.5v3h3.25a1.5 1.5 0 0 0 0-3zM18.5 9h-4.25a.75.75 0 0 0-.75.75v1.5a.75.75 0 0 0 .75.75h2.5a.75.75 0 0 1 0 1.5h-3.5a.75.75 0 0 0 0 1.5h4.25A2.25 2.25 0 0 0 20 12.75v-1.5A2.25 2.25 0 0 0 18.5 9zM19.5 7h-15A2.5 2.5 0 0 0 2 9.5v5A2.5 2.5 0 0 0 4.5 17h15a2.5 2.5 0 0 0 2.5-2.5v-5A2.5 2.5 0 0 0 19.5 7zM6 15H4.5v-1.5H6V15zm1.75-6a3 3 0 0 1 0 6H4.5a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 1 .75-.75h3.25z"></path></svg>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" data-alt="Dribbble Profile" href="#">
+<svg class="size-6" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10c.337 0 .668-.017.994-.05a9.98 9.98 0 0 0 7.852-12.01A9.983 9.983 0 0 0 12 2zm6.75 16.273a7.973 7.973 0 0 1-5.111 2.152 11.23 11.23 0 0 1-1.353-.082c-3.77-.523-6.48-3.332-7.143-6.837a7.996 7.996 0 0 1 7.23-9.452c.24-.04.484-.07.728-.088 4.3.26 7.64 3.73 7.64 8.018 0 .905-.152 1.772-.435 2.564l.001.002-.002-.002zM12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z"></path><path d="M9.42 6.13c.01-.004.02-.007.03-.01.32-1.72 2.05-3.05 3.99-2.98 2.03.07 3.71 1.63 4.01 3.64.07.45.11.9.13 1.36-2.03-.4-3.95-.97-5.83-1.62l-2.33-.61zm-4.32 3.66c1.86.3 3.6.84 5.3 1.5 1.48.57 2.9 1.25 4.3 1.9-2.26 2.37-5.32 3.64-8.72 3.32-1.28-.12-2.48-.52-3.58-1.12.04-.1.08-.2.11-.29 1.55-3.35 4.38-4.96 6.59-5.31zm12.33 3.33c-.15-2.09-1.23-4.04-2.92-5.3-1.78-1.32-4-2.01-6.26-2.14.3.83.47 1.7.53 2.58.12 1.64-.2 3.28-.96 4.74.88.2 1.76.32 2.62.36 2.44.11 4.76-.84 6.32-2.5.21-.22.4-.46.57-.7v.02z"></path></svg>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" data-alt="LinkedIn Profile" href="#">
+<svg class="size-6" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zm-11 5H5v10h3V8zm-1.5-2.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM19 8h-2.83c-.75 0-1.37.3-1.84.84V8h-3v10h3v-4.5c0-1.38.35-2.5 1.5-2.5s1.5 1.12 1.5 2.5V18h3V9.5c0-2.21-1.2-4-3.5-4z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
